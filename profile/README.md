@@ -1,91 +1,109 @@
-# 👋 Welcome to ISZ GROUP
+# ISZ GROUP | Enterprise AI Solutions, AI Agents & Smart Hardware
 
-**Your AI Partner for Smart Business.**  
+<p align="center">
+  <a href="https://iszgroup.com/">
+    <img src="https://github.com/user-attachments/assets/5e5537a5-beb8-418b-a321-630e3b6c0443" alt="ISZ GROUP - Enterprise AI solutions, autonomous AI agents, workflow automation, computer vision and smart hardware" width="100%">
+  </a>
+</p>
 
-_Transform Your Enterprise with Advanced AI._
+<p align="center">
+  <strong>Your AI Partner for Smart Business.</strong><br>
+  Enterprise AI strategy, custom software, autonomous agents, computer vision, workflow automation and smart hardware—from concept to production.
+</p>
 
-![ISZGROUP.COM](https://github.com/user-attachments/assets/5e5537a5-beb8-418b-a321-630e3b6c0443)
-
----
-
-## 🧠 About Us
-
-**ISZ GROUP** is a global AI solutions provider with strategic hubs in **Osaka**, **Silicon Valley**. 
-We architect intelligent systems that drive measurable business growth through:
-
-- 🤖 Autonomous AI Agents
-- 🔁 Workflow & Task Automation
-- 📊 Deep Learning & Predictive Analytics
-- 📚 Knowledge Management with Enterprise LLMs
-- 🧠 Custom AI Model Development
-- 🛠️ AI Hardware & Embedded Systems
-
-> Our mission is in our name: **Innovative Solutions delivering Zenith results.**
+<p align="center">
+  <a href="https://iszgroup.com/">ISZ GROUP</a> ·
+  <a href="https://isz.ai/">ISZ.AI</a> ·
+  <a href="https://isz.ai/services/">AI Services</a> ·
+  <a href="https://isz.ai/solutions/">AI Solutions</a> ·
+  <a href="https://isz.ai/case-studies/">Case Studies</a> ·
+  <a href="https://isz.ai/contact/">Talk to an Expert</a>
+</p>
 
 ---
 
-## 🌏 Global Brands, Local Impact
+## About ISZ GROUP
 
-| Brand       | Region               | Focus                                                           |
-|-------------|----------------------|------------------------------------------------------------------|
-| [**AHK.AI**](https://ahk.ai)       | Europe & North America | Autonomous Agents, Intelligent Workflows                       |
-| [**HayateAI**](https://hayateai.com) | Japan                | Chatbots, Process Automation, Multilingual Support             |
-| [**ISZ.AI**](https://isz.ai)       | Global (Hardware)     | Smart AI hardware, IoT integration, Embedded Intelligence      |
+**ISZ GROUP** is an enterprise AI company based in **Osaka, Japan**, serving organizations worldwide. We design, build and deploy production-ready AI systems around each customer's data, workflows, infrastructure and business goals.
 
+Through **[ISZ.AI](https://isz.ai/)**, our AI technology brand, we deliver end-to-end AI development across software, autonomous agents, intelligent automation, computer vision, predictive analytics, embedded AI and smart hardware OEM/ODM.
+
+> **ISZ** stands for **Innovative Solutions, Zenith results.**
+
+## Enterprise AI Capabilities
+
+- **Custom AI Software Development** — Secure, production-ready applications built around enterprise workflows and proprietary data.
+- **Autonomous AI Agents** — Goal-driven agents for research, operations, customer service and multi-step business processes.
+- **Enterprise LLMs, RAG & Knowledge Assistants** — Private AI assistants connected to internal documents, databases, Slack, Microsoft Teams and intranets.
+- **AI Workflow Automation & RPA** — Intelligent document routing, data entry, approvals, reporting and human-in-the-loop exception handling.
+- **Computer Vision & Industrial Inspection** — Automated defect detection, image analysis, segmentation and inline quality control.
+- **Machine Learning & Predictive Analytics** — Forecasting, predictive maintenance, optimization and decision-support systems.
+- **Edge AI & Embedded Intelligence** — Optimized on-device inference and integration with sensors, IoT products and embedded hardware.
+- **Smart Hardware OEM/ODM** — AI devices, voice products, companion robots and smart toys from concept and prototyping through manufacturing.
+- **Cloud, MLOps & Systems Integration** — Scalable deployment, monitoring and integration with CRM, ERP, HRIS, cloud platforms and legacy systems.
+
+## AI Solutions
+
+| Solution | Business outcome |
+|---|---|
+| [Intelligent Document Processing & AI OCR](https://isz.ai/solutions/intelligent-document-processing/) | Extract and validate data from invoices, forms, claims, contracts and complex tables. |
+| [Enterprise Knowledge Assistants & RAG](https://isz.ai/solutions/enterprise-knowledge-assistant/) | Help teams find trusted internal information and work securely with enterprise knowledge. |
+| [AI Customer Support](https://isz.ai/solutions/ai-customer-support/) | Automate first response, analyze sentiment and escalate complex cases to the right specialist. |
+| [AI Workflow Automation](https://isz.ai/solutions/business-process-automation/) | Automate repetitive back-office tasks, approvals and exception-heavy processes. |
+| [AI-Powered Products & Virtual Companions](https://isz.ai/solutions/ai-powered-products-virtual-companions/) | Create safe, brand-aligned digital and physical AI experiences. |
+| [Industrial Visual Inspection](https://isz.ai/solutions/industrial-visual-inspection/) | Detect defects at production speed and improve consistency, quality and yield. |
+| [Predictive Maintenance & Analytics](https://isz.ai/solutions/predictive-maintenance-analytics/) | Anticipate failures, improve planning and turn operational data into action. |
+
+## Industries
+
+We develop AI solutions for:
+
+- **Manufacturing** — Visual inspection, predictive maintenance, quality control and production optimization.
+- **Retail** — Personalization, demand forecasting, inventory optimization and customer support.
+- **Financial Services** — Document review, KYC/AML workflows, fraud signals and compliance automation.
+- **Education** — AI tutoring, learning assistants and content-generation tools.
+- **Entertainment & IP Owners** — Character AI, fan engagement, smart toys and licensed AI products.
+- **Logistics** — Document OCR, route optimization, warehouse automation and operational intelligence.
+- **Energy & Utilities** — Demand forecasting, asset monitoring and grid analytics.
+- **Enterprise Operations** — Internal search, knowledge management, onboarding and process automation.
+
+## Selected Work
+
+- **Multilingual enterprise AI assistant** — A knowledge-connected assistant serving employee and customer questions across languages.
+- **Industrial AI visual inspection** — Automated micro-defect detection designed to operate at full production-line speed.
+- **Licensed smart toy development** — AI, voice, memory and safety capabilities developed for a mass-produced character product.
+
+Explore more **[enterprise AI case studies](https://isz.ai/case-studies/)**.
+
+## Open-Source & Engineering Interests
+
+We are interested in practical, production-grade work across:
+
+- AI agents and multi-agent architectures
+- Enterprise RAG and knowledge systems
+- n8n, Dify, LangChain and Flowise workflows
+- AI microservices, APIs and integration templates
+- Computer vision and edge AI
+- MLOps, observability and secure deployment
+- Embedded AI and intelligent hardware
+
+We welcome conversations with customers, technology partners, researchers and open-source contributors.
+
+## Work With ISZ GROUP
+
+Do you need to move an AI initiative from idea or pilot into production?
+
+- **Group website:** [iszgroup.com](https://iszgroup.com/)
+- **Enterprise AI services:** [isz.ai](https://isz.ai/)
+- **Solutions:** [isz.ai/solutions](https://isz.ai/solutions/)
+- **Case studies:** [isz.ai/case-studies](https://isz.ai/case-studies/)
+- **Contact:** [isz.ai/contact](https://isz.ai/contact/)
+- **Email:** [contact@iszgroup.com](mailto:contact@iszgroup.com)
+- **Location:** Osaka, Japan · Serving enterprises worldwide
 
 ---
 
-## 🚀 Our Capabilities
-
-- **AI Agents** – Goal-driven, autonomous systems capable of real-world reasoning and execution.
-- **Enterprise LLMs** – Private language models trained on proprietary data for secure content generation and search.
-- **Computer Vision** – Defect detection, image segmentation, industrial inspection systems.
-- **Edge AI** – Optimized on-device AI with CoreML, TensorRT, and custom embedded hardware.
-- **Cloud & MLOps** – Kubernetes, MLflow, Kubeflow pipelines for scalable AI deployment.
-- **R&D** – Large-scale model distillation, open-source innovation, cutting-edge multi-agent architectures.
-
----
-
-## 🏭 Industries We Empower
-
-- **Manufacturing** – Predictive maintenance, visual defect inspection, yield optimization.
-- **Retail & Marketing** – AI-driven personalization, chatbot support, campaign automation.
-- **Legal & Admin** – Document review automation, AI contract summarization.
-- **Enterprise Ops** – Intelligent search, knowledge graph creation, onboarding acceleration.
-
-> From predictive analytics to AI-powered automation, we help businesses unlock new levels of efficiency, innovation, and growth.
-
----
-
-## 📈 Selected Success Stories
-
-- ✅ **Global Manufacturer** – 37% downtime reduction with predictive AI.
-- ✅ **Retail Giant** – +15% CSAT with multilingual chatbot automation.
-- ✅ **Legal Firm** – 70% reduction in document review time using custom NLP models.
-
----
-
-## 🌐 Contact & Collaboration
-
-- 🖥️ [Website](https://iszgroup.com)
-- 📧 [Contact](mailto:contact@iszgroup.com)
-- 🗾 Based in Osaka, Japan  
-- 🌍 Global offices: Silicon Valley
-
----
-
-## 🤝 Join the Community
-
-We're contributing to the following open-source initiatives:
-- 🔧 **n8n workflows**
-- 💬 **LangChain & Flowise agents**
-- 🧠 **Enterprise LLM systems**
-- 📦 **AI microservices & integration templates**
-- 🚀 **DIFY**
-
-_Contributions, partnerships, and ideas are always welcome!_
-
----
-
-> _"Innovative AI Solutions delivering Zenith results for businesses worldwide."_  
-> — **ISZ GROUP**
+<p align="center">
+  <strong>Innovative AI Solutions. Zenith Results.</strong><br>
+  <a href="https://iszgroup.com/">ISZ GROUP</a> · <a href="https://isz.ai/">ISZ.AI</a>
+</p>
