@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ISZ GROUP | Enterprise AI Solutions, AI Agents & Smart Hardware
 
 <p align="center">
@@ -141,3 +142,22 @@ AIの構想や実証実験を、本番運用へ進めませんか？
 <p align="center">
   <a href="https://iszgroup.com/">ISZ GROUP</a> · <a href="https://isz.ai/">ISZ.AI</a>
 </p>
+=======
+# .github — ISZ GROUP Organization Configuration & Profile
+
+> The primary GitHub organization metadata repository for **ISZ GROUP** (`@iszgroup`).
+
+This repository contains:
+- **`profile/README.md`**: The official bilingual GitHub Organization Profile landing page.
+- **`.github-templates/`**: Default Issue and Pull Request templates across all open-source repositories.
+
+---
+
+### About ISZ GROUP
+
+> ISZ GROUP builds enterprise AI software, autonomous AI agents, workflow automation, computer vision, and smart hardware solutions.
+
+- Website: https://iszgroup.com
+- Enterprise AI: https://isz.ai
+- GitHub: https://github.com/iszgroup
+>>>>>>> 51786a6 (feat: initial release — official organization profile and configurations)
