@@ -1,9 +1,8 @@
-<<<<<<< HEAD
 # ISZ GROUP | Enterprise AI Solutions, AI Agents & Smart Hardware
 
 <p align="center">
   <a href="https://iszgroup.com/">
-    <img width="1148" height="332" alt="ISZ GROUP and ISZ.AI - enterprise AI development, autonomous agents, workflow automation, computer vision and smart hardware" src="https://github.com/user-attachments/assets/89a17af9-2c87-4763-8e59-fe99335eb3f4" />
+    <img src="assets/header.png" alt="ISZ GROUP and ISZ.AI - enterprise AI development, autonomous agents, workflow automation, computer vision and smart hardware" width="100%">
   </a>
 </p>
 
@@ -104,7 +103,7 @@ ISZ GROUPのAIテクノロジーブランド **[ISZ.AI](https://isz.ai/ja/)** �
 
 - **Licensed smart toy development | IPスマートトイ開発**  
   AI conversation, voice, memory and safety capabilities developed for a mass-produced character product.  
-  会話AI、音声、記憶、安全機能を搭載したIPキャラクター製品を開発・量産。
+  会話AI、音声、記憶、安全機能を搭載したIPキャラクター製品を開発・量产。
 
 Explore **[ISZ.AI case studies](https://isz.ai/case-studies/)**. / **[ISZ.AIの事例](https://isz.ai/case-studies/)**をご覧ください。
 
@@ -142,22 +141,3 @@ AIの構想や実証実験を、本番運用へ進めませんか？
 <p align="center">
   <a href="https://iszgroup.com/">ISZ GROUP</a> · <a href="https://isz.ai/">ISZ.AI</a>
 </p>
-=======
-# .github — ISZ GROUP Organization Configuration & Profile
-
-> The primary GitHub organization metadata repository for **ISZ GROUP** (`@iszgroup`).
-
-This repository contains:
-- **`profile/README.md`**: The official bilingual GitHub Organization Profile landing page.
-- **`.github-templates/`**: Default Issue and Pull Request templates across all open-source repositories.
-
----
-
-### About ISZ GROUP
-
-> ISZ GROUP builds enterprise AI software, autonomous AI agents, workflow automation, computer vision, and smart hardware solutions.
-
-- Website: https://iszgroup.com
-- Enterprise AI: https://isz.ai
-- GitHub: https://github.com/iszgroup
->>>>>>> 51786a6 (feat: initial release — official organization profile and configurations)
