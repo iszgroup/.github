@@ -36,6 +36,18 @@ Through **[ISZ.AI](https://isz.ai/)**, the AI technology brand of ISZ GROUP, we 
 
 ISZ GROUPのAIテクノロジーブランド **[ISZ.AI](https://isz.ai/ja/)** を通じて、AIソフトウェア、自律型エージェント、インテリジェント・オートメーション、画像認識、予測分析、エッジAI、スマートハードウェアOEM/ODMを一気通貫で提供します。
 
+## Our Products | 自社プロダクト
+
+- **[ISZ Shiwake AI | ISZ 仕訳AI](https://shiwake.ai/)** — AI-native accounting and tax filing service for small businesses, sole proprietors and accounting firms in Japan. Chat with AI from bookkeeping to financial statements and tax returns, with e-Tax/eLTAX filing support.  
+  中小企業・個人事業主と税理士・会計事務所のためのAIネイティブ会計・税務申告サービス。AIと会話しながら、記帳から決算書・申告書の作成、e-Tax・eLTAXの電子申告まで。  
+  Free MCP server for Japanese tax calculations / 日本の税務計算の無料 MCP サーバー: [shiwake.ai/mcp](https://shiwake.ai/mcp/) · [shiwake-ai-mcp](https://github.com/iszgroup/shiwake-ai-mcp)
+
+- **[DenwaFlow](https://denwaflow.jp/)** — AI phone agent that completes reservations, orders and inquiries within the call.  
+  予約・受注・問い合わせを電話の中で完了する業務完結型AI電話エージェント。
+
+- **[ISZ Booking](https://book.isz.ai/)** — AI receptionist and online appointment scheduling software.  
+  AI受付・オンライン予約システム。
+
 ## Enterprise AI Capabilities | 提供領域
 
 - **Custom AI Software Development | カスタムAIソフトウェア開発**  
@@ -130,6 +142,7 @@ AIの構想や実証実験を、本番運用へ進めませんか？
 - **Services | サービス:** [isz.ai/services](https://isz.ai/services/)
 - **Solutions | ソリューション:** [isz.ai/solutions](https://isz.ai/solutions/)
 - **Case Studies | 導入事例:** [isz.ai/case-studies](https://isz.ai/case-studies/)
+- **Products | 自社プロダクト:** [shiwake.ai](https://shiwake.ai/) · [denwaflow.jp](https://denwaflow.jp/) · [book.isz.ai](https://book.isz.ai/)
 - **Contact | お問い合わせ:** [isz.ai/contact](https://isz.ai/contact/)
 - **Email:** [contact@iszgroup.com](mailto:contact@iszgroup.com)
 - **Location | 所在地:** Osaka, Japan / 大阪、日本 — Serving enterprises worldwide / グローバル対応
